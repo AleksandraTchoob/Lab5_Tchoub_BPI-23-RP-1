@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа № 5. Каталог товаров</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Каталог товаров</h1>
+
+  <!-- Область сообщений -->
+  <p id="message" class="message"></p>
+
+  <!-- Панель управления: Поиск, Фильтр, Сортировка -->
+  <div class="controls">
+    <input type="text" id="search-input" class="search-input" placeholder="Поиск по названию">
+    
+    <select id="category-filter" class="filter-select">
+      <!-- Категории будут добавлены динамически из data.js -->
+    </select>
+
+    <select id="sort-select" class="filter-select">
+      <option value="default">Сортировка по умолчанию</option>
+      <option value="price-asc">Цена: по возрастанию</option>
+      <option value="price-desc">Цена: по убыванию</option>
+    </select>
+  </div>
+
+  <!-- Область списка товаров -->
+  <div id="products-list"></div>
+
+  <!-- Подключение главного файла как ES-модуля -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
